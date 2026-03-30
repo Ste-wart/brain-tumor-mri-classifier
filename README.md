@@ -157,7 +157,7 @@ git clone <your-github-repo-link>
 2. Open the notebook:
 
 ```bash
-trans.ipynb
+main.ipynb
 ```
 
 3. Run all cells sequentially (recommended via **Google Colab** with GPU enabled).

@@ -1,3 +1,8 @@
 # Files to leave on local
-
+__pycache__/
+.config/
 dataset/
+*.zip
+*.tflite
+*.keras
+*.h5
